@@ -222,12 +222,12 @@ console.log();
 // let addedWord // prompt
 // Добавляйте вводные данные в массив пока не наполнится с 10 элементами
 
-    // while (arr.length < 10) {
-    //   let input = prompt(`(${arr.length + 1}/10):`);
-    //   if (input !== null && input.trim() !== "") {
-    //     arr.push(input);
-    //   }
-    // }
+// while (arr.length < 10) {
+//   let input = prompt(`(${arr.length + 1}/10):`);
+//   if (input !== null && input.trim() !== "") {
+//     arr.push(input);
+//   }
+// }
 
 // console.log("Массив:", arr);
 
@@ -258,6 +258,148 @@ console.log();
 
 // ? ///////////////
 // function javascript(arr) {
- 
+
 // }
 // console.log((arr = [1, 2, 3, 4, 3, 3, 2]));
+
+// let arr = [2, 5, 7, 8, 10];
+// console.log(
+//   arr.reduce((acc, el) => {
+//     if (el % 2 === 0) {
+//       return acc + el;
+//     }
+//     return acc;
+//   }, 0)
+// );
+// console.log(
+//   arr.reduce((acc, el) => {
+//     if (el % 2 !== 0) {
+//       return acc * el;
+//     }
+//     return acc;
+//   }, 1)
+// );
+
+//  Жооп:
+// Жуп сандардын суммасы = 2 + 8 + 10 = 20
+// Так сандардын көбөйтмөсү = 5 * 7 = 35
+
+// let text = "Salam JavaScript dunyosy";
+// let count = 0;
+
+// console.log(
+//   text.some((el) => {
+//     if (el === "a") {
+//       count + 1;
+//     } else if (el === "e") {
+//       count + 1;
+//     } else if (el === "i") {
+//       count + 1;
+//     } else if (el === "u") {
+//       count + 1;
+//     } else if (el === "y") {
+//       count + 1;
+//     } else {
+//       el
+//     }
+//   })
+// );
+
+// Жооп: 7 (a, a, a, i, u, o, y)
+
+// let arr = [4, 15, 2, 9, 30, 7];
+
+// console.log(
+//   arr.reduce((acc, el) => {
+//     return el > acc ? el : acc;
+//   }, arr[0])
+// );
+// console.log(
+//   arr.reduce((acc, el, idx) => {
+//     return el < acc ? idx : acc;
+//   }, arr[0])
+// );
+
+// Жооп:
+// Эң кичине: 2 (index 2)
+// Эң чоң: 30 (index 4)
+// let n = 6;
+
+// setInterval(() => {
+//   if (n === 0) {
+//     n = 0;
+//   } else {
+//     n -= 1;
+//   }
+//   console.log(n);
+// }, 1000);
+
+// let words = ["кичи", "орточу", "узун", "абданузун", "кыска"];
+
+// console.log(
+//   words.map((el) => {
+//     el[0];
+//   })
+// );
+
+// const fruits = ["apple", "banana", "orange"];
+// fruits.splice(1, 3, "grape", "mango");
+// console.log(fruits);
+
+//   Задача
+// Учитывая массив чисел и индекс, вернуть либо индекс наименьшего числа, которое больше элемента с заданным индексом, либо, -1если такого индекса нет (или, где применимо, Nothingаналогичное пустое значение).
+
+// Примечания
+// Возможно несколько правильных ответов. В этом случае верните любой из них.
+// Указанный индекс будет находиться внутри указанного массива.
+// Таким образом, указанный массив никогда не будет пустым.
+
+// Пример
+// leastLarger( [4, 1, 3, 5, 6], 0 )  =>  3
+// leastLarger( [4, 1, 3, 5, 6], 4 )  => -1
+
+// function leastLarger(a, i) {
+
+// }
+
+// console.log(leastLarger([4, 1, 3, 5, 6], 0));
+
+// function doubleChar(str) {
+//   let res = str
+//     .split("")
+//     .map((el) => el)
+//     .join("");
+//   return res;
+// }
+// console.log(doubleChar("abcd"));
+
+// function isPalindrome(x) {
+
+// }
+// console.log((isPalindrome("bob"), true));
+
+//? /////////////////////////////////////////////\
+// function powersOfTwo(n) {
+//   let result = [];
+//   for (let i = 0; i <= n; i++) {
+//     result.push(2 ** i);
+//   }
+//  return result
+// }
+// console.log(powersOfTwo(5));
+
+// ? /////////////////////////////////////////////\\\
+
+// function solution(str, ending) {
+//   return str ;
+// }
+// console.log(solution("abcde", "cde"));
+
+
+
+// ? //////////////////////////////////////////////////////
+
+
+function largestPairSum (numbers) {
+ return 
+}
