@@ -1,6 +1,8 @@
 // let arr = [5, 7, 34, true, "hello", false, "78"];
 // console.log(arr.filter((el) => typeof el === "number"));
 
+// const { Logger } = require("sass");
+
 // let arr2 = "time1, time2, time3";
 // let sorted = arr2
 //   .split("")
@@ -391,15 +393,175 @@ console.log();
 // ? /////////////////////////////////////////////\\\
 
 // function solution(str, ending) {
-//   return str ;
+//   return str.endsWith(ending)
 // }
 // console.log(solution("abcde", "cde"));
 
+// ? //////////////////////////////////////////////////////
 
+// function largestPairSum(numbers) {
+//   let res = numbers.sort((a, b) => b - a);
+//   let result = res[0] + res[1];
+//   console.log(res);
+//   return result;
+// }
+// console.log(largestPairSum([10, 14, 2, 23, 19]));
+// ? /////////////////////////////////////////////////////
+
+// function alphabetPosition(text) {
+//   return text
+//     .toLowerCase()
+//     .replace(/[^a-z]/g, "")
+//     .split("")
+//     .map((e) => e.charCodeAt(0) - 96)
+//     .join(" ");
+// }
+
+// console.log(alphabetPosition(""));
 
 // ? //////////////////////////////////////////////////////
 
+// var uniqueInOrder = function (iterable) {
+// let result = [];
 
-function largestPairSum (numbers) {
- return 
-}
+// for (let i = 0; i < iterable.length; i++) {
+//   if (i === 0 || iterable[i] !== iterable[i - 1]) {
+//     result.push(iterable[i]);
+//   }
+// }
+
+// return result;
+// return [...iterable].filter((el, idx) => el !== iterable[idx - 1]);
+// };
+
+// console.log(uniqueInOrder("AAAABBBCCDAABBB"));
+
+// function sumTwoSmallestNumbers(numbers) {
+//   numbers.sort((a, b) => a - b);
+//   return numbers[0] + numbers[1];
+// }
+
+// console.log(sumTwoSmallestNumbers([5, 8, 12, 19, 22]));
+
+// ?  //////////////////////////////////////////////////////////////////
+
+// function gettt(item) {
+//   return item.map((el, idx) => el);
+// }
+
+// console.log(gettt(["banan"]));
+// ? ////////////////////////////////////////////////////////////////////////
+
+// function move(position, roll) {
+//   return position + roll * 2;
+// }
+// console.log(move(4, 5));
+
+//  ? /////////////////////////////////////////////////////////////////
+
+// function capitalsFirst(str) {
+//   let words = str.split(" ");
+//   let upper = words.filter(function (x) {
+//     return x.charAt(0).match(/[A-Z]/);
+//   });
+//   let lower = words.filter(function (x) {
+//     return x.charAt(0).match(/[a-z]/);
+//   });
+//   return upper.concat(lower).join(" ");
+// }
+
+// // console.log(reorderWords(s));
+
+// console.log(reorderWords("«Эй, ты уже сортируешь меня!»"));
+//   ? /////////////////////////////////////////////////////////
+
+// 1 => ['1:0', '2:0', '3:0', '4:0', '2:1', '3:1', '4:1', '3:2', '4:2', '4:3']
+// let count = 0;
+// const string = [
+//   "1:0",
+//   "2:0",
+//   "3:0",
+//   "4:0",
+//   "2:1",
+//   "3:1",
+//   "4:1",
+//   "3:2",
+//   "4:2",
+//   "4:3",
+// ];
+// let ress = string.join(" ").split("");
+// console.log(ress.join(" "));
+
+// const string = [
+//   "1:0",
+//   "2:0",
+//   "3:0",
+//   "4:0",
+//   "2:1",
+//   "3:1",
+//   "4:1",
+//   "3:2",
+//   "4:2",
+//   "4:3",
+// ];
+
+// let sum = 0;
+
+// for (let item of string) {
+//   const [left, right] = item.split(":").map(Number);
+//   if (left !== right) {
+//     sum += 3;
+//   } else if (left === right) {
+//     sum += 1;
+//   }
+// }
+
+// console.log(sum);
+// console.log(
+//   string.map((el) => {
+//     if (el[0] !== el[2]) {
+//       return (sum += 3);
+//     } else if (el[0] === el[2]) {
+//       return (sum += 1);
+//     }
+//   })
+// );
+
+// 2 => "Ban"
+// let str = "ban";
+// for (let i = 0; i < str.length; i++) {
+//   const e = str.split("");
+//   console.log(e.map((el, idx) => el.repeat(idx + 1)));
+// }
+
+// 3 => "www.codewars.com#about"
+// let ss = "www.codewars.com#about";
+// let some = ss.indexOf("#");
+// let res = ss.slice(0, some);
+// console.log(res);
+
+// 4 => Найдите все число которые выводить пользователь пока не выведить 0
+// function getNumbers() {
+//   let numbers = [];
+//   while (true) {
+//     let num = Number(prompt("Сан киргиз: "));
+//     if (num === 0) break;
+//     numbers.push(num);
+//   }
+//   return numbers;
+// }
+// console.log(getNumbers());
+
+// 5 => getCount()
+// function getCount(str) {
+//   let count = 0;
+//   const au = "aeiou";
+//   for (let i = 0; i < str.length; i++) {
+//     if (au.includes(str[i])) {
+//       count++;
+//     }
+//   }
+//   return count;
+// }
+
+// console.log(getCount("banana"));
