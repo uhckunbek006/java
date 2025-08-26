@@ -1,6 +1,17 @@
 // let arr = [5, 7, 34, true, "hello", false, "78"];
 // console.log(arr.filter((el) => typeof el === "number"));
 
+// const { use } = require("react");
+
+// const { Value } = require("sass");
+
+// let res = 12;
+
+// console.log(Math.sqrt(KB));
+// console.log(Math.cbrt(KUB));
+// console.log(Math.abs("-100" --> "100"));
+// console.log(Math.pow(2, 3 --> 8));
+
 // const { Logger } = require("sass");
 
 // let arr2 = "time1, time2, time3";
@@ -159,8 +170,8 @@
 // 2. Вам даны переменные a=10, b=35. Создайте переменную result, и сделайте так, чтобы в консоли значение переменной result было string.
 // 3. Вам дана переменная a=10, выведите в консоль тип этой переменной - string.
 
-let a = 10;
-console.log();
+// let a = 10;
+// console.log();
 
 // let arr1 = "apple";
 // let res = arr1.split("");
@@ -565,3 +576,657 @@ console.log();
 // }
 
 // console.log(getCount("banana"));
+
+//  ?  //////////////////////////////////////////////////////////////////
+
+// function arrayPlusArray(arr1, arr2) {
+//   return arr1.concat(arr2).reduce((a, b) => a + b);
+// }
+// console.log(arrayPlusArray([1, 2, 3], [4, 5, 6, 7]));
+
+// ? //////////////////////////////////////////////////////////////////////
+
+// function derive(coefficient, exponent) {
+//   let a = coefficient;
+//   let b = exponent;
+//   const res = a * b;
+//   return `${res}x^${b - 1}`;
+// }
+
+// function derive(a, b) {
+//   return a * b + "x^" + (b - 1);
+// }
+// console.log(derive(7, 8));
+
+// ? ///////////////////////////////////////////////////////////////////////////////
+
+// const zeroFuel = (distanceToPump, mpg, fuelLeft) => {
+//   return fuelLeft * mpg >= distanceToPump;
+// };
+// console.log(zeroFuel(50, 25, 2));
+
+// ? ///////////////////////////////////////////////////////////////////////////
+
+// function multiTable(number) {
+//   let result = "";
+//   for (let i = 1; i <= 10; i++) {
+//     result += `${number} * ${i} = ${number * i}\n`;
+//   }
+//   return result;
+//   let result = "";
+//   for (let i = 1; i <= 10; i++) {
+//     result += `${i} * ${number} = ${i * number}`;
+//     if (i < 10) result += "\n";
+//   }
+//   return result;
+// }
+// console.log(multiTable(5));
+
+// ? /////////////////////////////////////////////////////////////////////////////////////
+
+// function betterThanAverage(classPoints, yourPoints) {
+//   let res = classPoints.reduce((acc, el) => acc + el, 0);
+//   let result = res / classPoints.length;
+//   return result < yourPoints;
+// return yourPoints > classPoints.reduce((a, b) => a + b, 0) / classPoints.length;
+// return (
+//   yourPoints > classPoints.reduce((acc, el) => (acc + el,0) / classPoints.length)
+// );
+// }
+
+// console.log(betterThanAverage([80, 70, 55, 44, 33], 77  ));
+
+// ? //////////////////////////////////////////////////////////////////////////////////
+
+// function numberToString(num) {
+//   return String(num);
+// }
+
+// console.log(numberToString(123));
+
+// ? //////////////////////////////////////////////////////////////////////////////////////
+// const reverseSeq = (n) => {
+//   let res = [];
+//   for (let i = n; i > 0; i--) {
+//     res.push(i);
+//   }
+//   return res;
+// };
+
+// console.log(reverseSeq(5));
+
+// ? /////////////////////////////////////////////////////////////////////
+
+// function first(arr, n) {
+//   if (n >= 0) {
+//     return arr.splice(arr, n);
+//   }
+//   return arr.splice(arr, 1);
+// }
+// console.log(first(["a", "b", "c", "d", "e"]));
+
+//  ? ////////////////////////////////////////////////////////////////
+
+// function reverseWords(str) {
+//   return str.split(" ").reverse().join(" ");
+// }
+// console.log(
+//   reverseWords("The greatest victory is that which requires no battle")
+// );
+
+// ? ///////////////////////////////////////////////////////////////////////////
+
+// function squareOrSquareRoot(array) {
+//   const result = [];
+//   for (let i = 0; i < array.length; i++) {
+//     const num = array[i];
+//     const root = Math.sqrt(num);
+//     if (Number.isInteger(root)) {
+//       result.push(root);
+//     } else {
+//       result.push(num ** 2);
+//     }
+//   }
+//   return result;
+// }
+
+// console.log(squareOrSquareRoot([4, 3, 9, 7, 2, 1]));
+
+// ? ///////////////////////////////////////////////////////////////////////////
+
+// function findAverage(array) {
+//   if (array.length === 0) return 0;
+
+//   let sum = 0;
+//   for (let i = 0; i < array.length; i++) {
+//     sum += array[i];
+//   }
+//   return sum / array.length;
+// }
+
+// console.log(findMiddle([1, 2, 4, 5, 4, 3, 4, 5]));
+
+//  ? //////////////////////////////////////////////////////////////////////////
+
+// var summation = function (num) {
+//   let sum = 0;
+//   for (let i = 1; i <= num; i++) {
+//     sum += i;
+//   }
+//   return sum;
+// };
+
+// function summation(num) {
+//   return (num * (num + 1)) / 2;
+// }
+
+// console.log(summation(11));
+
+//  ? ///////////////////////////////////////////////////////////////////////
+// function bonusTime(salary, bonus) {
+// if (bonus) {
+//   return   `£${salary * 10}`
+// } else {
+//   return `£${salary}`
+// }
+// }
+
+// ? ////////////////////////////////////////////////////////////////////////
+
+// String.prototype.toAlternatingCase = function () {
+//   return this.split("")
+//     .map((el) =>
+//       el === el.toUpperCase() ? el.toLowerCase() : el.toUpperCase()
+//     )
+//     .join("");
+// };
+
+// ? ////////////////////////////////////////////////////////////////////////////////
+
+// function _if(bool, func1, func2) {
+//   return bool ? func1() : func2();
+// }
+// console.log(
+//   _if(
+//     true,
+//     () => "1",
+//     () => "2"
+//   )
+// );
+
+//  ? ///////////////////////////////////////////////////////////////////////////
+
+// let database = [
+//   {
+//     title: "Samsung S10",
+//     price: 800,
+//     count: 6,
+//     category: "samsung",
+//   },
+//   {
+//     title: "iPhone 13 Pro",
+//     price: 1200,
+//     count: 9,
+//     category: "apple",
+//   },
+//   {
+//     title: "Xiaomi Mi 10",
+//     price: 500,
+//     count: 2,
+//     category: "xiaomi",
+//   },
+//   {
+//     title: "Samsung S9",
+//     price: 600,
+//     count: 4,
+//     category: "samsung",
+//   },
+//   {
+//     title: "iPhone 11",
+//     price: 850,
+//     count: 1,
+//     category: "apple",
+//   },
+// ];
+
+// function task1(obj, word) {
+//   return obj.filter((el) => {
+//     return el.category === word;
+//   });
+// }
+// console.log(task1(database, "apple"));
+
+// ? ///////////////////////////////////////////////////////////////////////////////
+
+// ПОИСК
+// Дан массив с товарами
+// let database = [
+//   {
+//     title: "Samsung S10",
+//     price: 800,
+//     count: 6,
+//     category: "samsung",
+//   },
+//   {
+//     title: "iPhone 13 Pro",
+//     price: 1200,
+//     count: 9,
+//     category: "apple",
+//   },
+//   {
+//     title: "Xiaomi Mi 10",
+//     price: 500,
+//     count: 2,
+//     category: "xiaomi",
+//   },
+//   {
+//     title: "Samsung S9",
+//     price: 600,
+//     count: 4,
+//     category: "samsung",
+//   },
+//   {
+//     title: "iPhone 11",
+//     price: 850,
+//     count: 1,
+//     category: "apple",
+//   },
+// ];
+
+// function task1(obj, word) {
+//   return obj.filter((el) => {
+//     return el.title.toLowerCase() === word.toLowerCase();
+//   });
+// }
+// console.log(task1(database, "samsung s9"));
+
+//  ? ///////////////////////////////////////////////////////////////////////////////
+
+// let employees = [
+//   { name: "Jack", salary: 10000, overTime: 4 },
+//   { name: "Tom", salary: 15000, overTime: 3 },
+//   { name: "Jessica", salary: 20000, overTime: 9 },
+//   { name: "Helen", salary: 25000, overTime: 2 },
+//   { name: "Peter", salary: 30000, overTime: 7 },
+// ];
+
+// function checkTask(a) {
+//   return a.map((el) => {
+//     const bonus = el.salary + el.overTime * 200;
+//     return {
+//         name: el.name,
+//         salary: bonus + el.salary
+//     }
+//   });
+// }
+// console.log(checkTask(employees));
+
+// ? //////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// Создать функцию checkTask, которая будет рассчитывать расход топлива автомобиля,
+// будет принимать 2 аргумента
+
+// 1-й сколько понадобилось топлива на это
+
+// 2-й сколько всего километров проехали
+
+// затем функция должна рассчитать сколько ушло топлива на 100 км и вернуть результат вида:
+
+// 'На 100км было израсходовано 10 литров топлива'
+// Например:
+
+// console.log(checkTask(10, 20))
+// На 100км было израсходовано 50.0 литров топлива
+
+// function checkTask(km, u) {
+//   let res = (km / u) * 100;
+//   console.log(res);
+
+// }
+
+// console.log(checkTask(50, 100));
+
+//  ? //////////////////////////////////////////////////////////////////////////////////////////
+
+// let users = [
+//   { name: "Jack", age: 35, work: "IT-backend developer" },
+//   { name: "Helen", age: 35, work: "Nurse" },
+//   { name: "Bob", age: 35, work: "Driver" },
+//   { name: "Jessica", age: 35, work: "IT-frontend developer" },
+//   { name: "Helga", age: 35, work: "IT-HR" },
+// ];
+// function checkTask(a) {
+//   return a.map((el) => {
+//     let res = el.name;
+//     console.log(
+//       `Здравствуйте '${el.name}', в магазине Sulpak идет акция скидка на все ноутбуки 10%`
+//     );
+//   });
+// }
+// console.log(checkTask(users));
+
+// ? ///////////////////////////////////////////////////////////////////////////////////////////
+
+// let students = [
+//   { student: "Jack", marks: 43 },
+//   { student: "Tom", marks: 92 },
+//   { student: "Helen", marks: 85 },
+//   { student: "Peter", marks: 58 },
+//   { student: "Jessica", marks: 78 },
+// ];
+
+// function checkTask(s) {
+//   return s.sort((a, b) => b.marks - a.marks);
+// }
+
+// console.log(checkTask(students));
+
+// ? ///////////////////////////////////////////////////////////////////////////////////////////////
+
+// let str = "Hello";
+// let num = 0;
+
+// for (let i = 0; i < str.length; i++) {
+//   if (i % 2 === 0) {
+//     console.log(str[i]);
+//   }
+// }
+
+//  ? ////////////////////////////////////////////////////////////////////////////////////////////////
+
+// 120
+// т.к. 120 = 2 x 3 x 4 x 5
+// let nums = [2, 3, 4, 5];
+// let nn = 1;
+// for (const num of nums) {
+//   nn *= num;
+// }
+
+// console.log(nn);
+
+//  ? /////////////////////////////////////////////////////////////////////////////////
+
+// let obj = {
+//   Бишкек: "Кыргызстан",
+//   Минск: "Беларусь",
+//   Москва: "Россия",
+//   Киев: "Украина",
+// };
+// for (const city in obj) {
+//   console.log(`${city} - это ${obj[city]} `);
+// }
+
+// ? //////////////////////////////////////////////////////////////////////////////////////
+
+// let num = [2, 5, 9, 15, 0, 4];
+// let r = 0;
+// for (const nu of num) {
+//   if (nu % 2 === 0) {
+//     r += nu;
+//   }
+// }
+// console.log(r);
+
+// ? ////////////////////////////////////////////////////////////////////////////////////////
+
+// ['aaaqqq', 'zzzqq']
+// let res = ["aaa", "aaaqqq", "zzzqq", "zz", "qsaa", "q", "az"];
+// res.filter((el) => {
+//   if (el.length >= 5) {
+//     console.log(el);
+
+//   }
+// });
+
+// ? ///////////////////////////////////////////////////////////////////////////////////////////
+
+// let arr1 = [1, 2, 3];
+// let arr2 = [4, 5, 6];
+// let re = [];
+// for (const el of arr1) {
+//   re.push(el);
+// }
+// for (const el of arr2) {
+//   re.push(el);
+// }
+// console.log(re);
+
+// ? //////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// let users = [
+//   { name: "Jack", age: 15 },
+//   { name: "Helen", age: 34 },
+//   { name: "Tom", age: 20 },
+//   { name: "Bob", age: 54 },
+//   { name: "Jessica", age: 13 },
+// ];
+
+// function getTask(arr) {
+//   let result = arr.filter((el) => el.age > 18);
+//   return result.map((el) => {
+//     return `Hello, (${el.name}), the grand sale has begun, prices are reduced by 20%!`;
+//   });
+// }
+// console.log(getTask(users));
+
+//  ? ////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// const numbers = [5, 10, 15, 20];
+// let res = 0;
+
+// for (const el of numbers) {
+//   res += el;
+// }
+// console.log(res);
+
+// ? ////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// const fruits = ["apple", "banana", "cherry"];
+// let n = [];
+// for (const el of fruits) {
+//   console.log(el.toUpperCase());
+// }
+
+//  ? ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// const nums = [1, 2, 3, 4, 5, 6, 7, 8];
+// for (const el of nums) {
+//   if (el % 2 === 0) {
+//     console.log(el);
+//   }
+// }
+
+// ? ///////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// const words = ["hi", "javascript", "forof", "task"];
+// for (const el of words) {
+//   console.log(el.length);
+// }
+
+// ? //////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// const arr1 = [1, 2, 3];
+// const arr2 = [4, 5, 6];
+// let re = [];
+
+// for (const el of arr1) {
+//   re.push(el);
+// }
+// for (const el of arr2) {
+//   re.push(el);
+// }
+// console.log(re);
+
+// ? //////////////////////////////////////////////////////////////////////////////////
+
+// const n = [4, 5, 6];
+// const re = [];
+// for (const [idx, el] of n.entries()) {
+//   re.push(el + idx);
+// }
+// console.log(re);
+
+// ? ///////////////////////////////////////////////////////////////////////////////////
+
+// const fruits = ["apple", "banana", "cherry"];
+// const re = [];
+
+// for (const [idx, el] of fruits.entries()) {
+//   console.log(` ${idx}: ${el}`);
+// }
+
+// ? ///////////////////////////////////////////////////////////////////////////////////
+
+// const arr1 = [1, 2, 3];
+// const arr2 = [4, 5, 6];
+// const re = [];
+
+// for (const [idx, el] of arr1.entries()) {
+//   re.push(el + arr2[idx]);
+// }
+// console.log(re);
+
+//  ? ///////////////////////////////////////////////////////////////////////////////
+
+// const arr1 = [1, 2, 3];
+// const arr2 = [4, 5, 6];
+// const arr3 = [7, 8, 9];
+// const re = [];
+// for (const [idx, el] of arr1.entries()) {
+//   re.push(el + arr2[idx] + arr3[idx]);
+// }
+// console.log(re);
+
+// ? /////////////////////////////////////////////////////////////////////////////////
+
+// const arr1 = [1, 2, 3, 10];
+// const arr2 = [4, 5, ];
+// const re = [];
+
+// for (const [idx, el] of arr2.entries()) {
+//   re.push(el + arr1[idx]);
+// }
+// console.log(re);
+
+//  ? /////////////////////////////////////////////////////////////////////////////////
+
+// const arr1 = [1, 2, 3, 10];
+// const arr2 = [4, 5];
+// const arr3 = [7, 8, 9, 12, 15];
+// const re = [];
+// const minLength = Math.min(arr1.length, arr2.length, arr3.length);
+
+// for (const [idx, el] of arr1.entries()) {
+//   if (idx < minLength) {
+//     re.push(el + arr2[idx] + arr3[idx]);
+//   }
+// }
+
+// console.log(re);
+
+//  ? //////////////////////////////////////////////////////////////////////////////
+
+// const numbers = [10, 15, 20, 25, 30];
+// for (const key in numbers) {
+//   if (numbers[key] % 2 === 0) {
+//     console.log(key+":", numbers[key]);
+//   }
+// }
+
+// ? //////////////////////////////////////////////////////////////////////////////
+
+// const student = {
+//   name: "Ali",
+//   age: 20,
+//   grade: "A",
+//   city: "Bishkek",
+// };
+
+// for (const key in student) {
+//   console.log(key + ":", student[key]);
+// }
+
+// ? /////////////////////////////////////////////////////////////////////////////
+
+// const scores = {
+//   math: 90,
+//   english: 75,
+//   physics: 85,
+//   chemistry: 60,
+// };
+
+// for (const key in scores) {
+//   if (scores[key] >= 85) {
+//     console.log(key + ":", scores[key]);
+//   }
+// }
+
+// ? /////////////////////////////////////////////////////////////////////////////
+
+// const products = {
+//   apple: 50,
+//   banana: 30,
+//   cherry: 20,
+// };
+// for (const key in products) {
+//   let re = products[key] + products[key];
+//   console.log(key + ":" , re);
+//   products[key] = products[key] * 2;
+// }
+// console.log(products);
+
+// ? /////////////////////////////////////////////////////////////////////////////
+
+// const products = [
+//   { name: "apple", price: 50 },
+//   { name: "banana", price: 30 },
+//   { name: "cherry", price: 20 },
+// ];
+// for (const key in products) {
+//   products[key].price *= 2;
+// }
+// console.log(products);
+
+// ? /////////////////////////////////////////////////////////////////////////////
+
+// const products = [
+//   { name: "apple", price: 50, quantity: 10 },
+//   { name: "banana", price: 30, quantity: 5 },
+//   { name: "cherry", price: 20, quantity: 8 },
+// ];
+// for (const i in products) {
+//   for (const key in products[i]) {
+//     console.log(key + ":", products[i][key]);
+//   }
+// }
+
+// let e = [1, 2, 3, 4, 5];
+// console.log(e.map((el)=> el **2));
+
+// ? ///////////////////////////////////////////////////////////////////////////
+
+var firstName = {
+  A: "Alpha",
+  B: "Beta",
+  C: "Cache",
+  L: "Logic",
+};
+var surname = {
+  A: "Analogue",
+  B: "Bomb",
+  C: "Catalyst",
+  B: "Brentwood",
+};
+
+function aliasGen(first, last) {
+  let firstLetterName = first[0].toUpperCase();
+  let firstLetterSurname = last[0].toUpperCase();
+
+  if (!firstLetterName.match(/[A-Z]/) || !firstLetterSurname.match(/[A-Z]/)) {
+    return "Your name must start with a letter from A - Z.";
+  }
+
+  return firstName[firstLetterName] + " " + surname[firstLetterSurname];
+}
+
+console.log(aliasGen("limon", "b"));
